@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#2b1631"/>
+  <circle cx="600" cy="250" r="320" fill="#e8b04b" opacity="0.08"/>
+  <path d="M600 360 V230" stroke="#e8b04b" stroke-width="9" stroke-linecap="round"/>
+  <path d="M600 250 C520 235 495 165 525 120 C585 138 640 195 600 250Z" fill="#3fa06a"/>
+  <path d="M600 260 C680 245 705 175 675 130 C615 150 560 205 600 260Z" fill="#e8b04b"/>
+  <text x="600" y="455" font-family="Georgia, serif" font-size="84" fill="#fbf2ea" text-anchor="middle" font-weight="600">Sera</text>
+  <text x="600" y="510" font-family="system-ui, sans-serif" font-size="30" fill="#e3d3da" text-anchor="middle">Your gift companion on Kapruka</text>
+  <text x="600" y="556" font-family="system-ui, sans-serif" font-size="24" fill="#e8b04b" text-anchor="middle">English · සිංහල · Singlish</text>
+</svg>

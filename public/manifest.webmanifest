@@ -1,0 +1,12 @@
+{
+  "name": "Sera — Kapruka gift companion",
+  "short_name": "Sera",
+  "description": "Trilingual AI shopping companion for Kapruka.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1b0d20",
+  "theme_color": "#2b1631",
+  "icons": [
+    { "src": "/leaf.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
